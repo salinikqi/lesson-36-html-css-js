@@ -40,3 +40,17 @@ $('.square').click(function(){
         'height': '200px',
     });
 });
+
+$('.testing').click(function(){
+    $('.testing').animate({
+        'left': '+=50px',
+        'opacity': '0.25'
+    },
+    300,
+    function(){
+        console.log("Animation complete");
+    }
+
+    );
+
+});
